@@ -1,0 +1,637 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f5f7fb;
+    color:#333;
+}
+
+
+/* Common settings Starts*/
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.sections-title{
+    color:black;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Common settings Ends*/
+
+
+/* -------------------------------------------------- */
+/* Header Start */
+/* -------------------------------------------------- */
+.header{
+    background:white;
+    border-bottom:none;
+    position: sticky;
+    top:0;
+    z-index:1000;
+    height:80px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: #563232; */
+    
+}
+.header-left-section{
+    display:flex;
+    align-items: center;
+    gap:10px;
+}
+.logo{
+    height:70px;
+    margin-left:24px;
+    /* background-color: orange; */
+    border-radius: 7px;
+}
+/* .logo-text{
+    font-weight:bolder;
+    font-size:18px;
+    color:black;
+} */
+
+/* Nav hidden by default on ALL screen sizes */
+.nav{
+    display: none;
+}
+
+/* Nav shown when hamburger is clicked — works on ALL screen sizes */
+.nav.show{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 220px;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 0 0 8px 8px;
+    z-index: 999;
+    gap: 0;
+}
+.nav a{
+    padding: 10px 0;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+}
+.nav a:last-child{
+    border-bottom: none;
+}
+.nav a:hover{
+    color: #0077ff;
+}
+.nav-link{
+    /* border:1px solid white; */
+    padding:10px;
+    border-radius: 20px;
+}
+
+
+.header-right-section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 20px;
+}
+.phone-box{
+display: flex;
+    align-items: center;
+    margin-right: 10px;
+    border: 1px solid black;
+    padding:10px 5px;
+    border-radius: 10px;
+    height:30px;
+    text-decoration: none;
+}
+.phone-box:hover{
+    transform: scale(1.05);
+}
+.phone-icon{
+    width:20px;
+    height:28px;
+    margin-right: 1px;
+}
+.phone-number{
+font-size:15px;
+    text-align:center;
+    text-wrap:nowrap;
+    color:black;
+}
+/* Hamburger always visible on ALL screen sizes */
+.menu-toggle{
+    display: block;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 15px;
+    color:black;
+}
+.menu-toggle:hover{
+    transform: scale(1.05);
+}
+/* -------------------------------------------------- */
+/* Header End */
+/* -------------------------------------------------- */
+
+/* -------------------------------------------------- */
+/* Why Choose Us Section Starts */
+/* -------------------------------------------------- */
+.why-choose-us-section{
+    margin-top:100px;
+}
+
+.why-choose-us-container{
+    display:flex;
+    justify-content:left;
+    align-items: center;
+    gap:30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+.why-choose-us-card{
+    flex: 1 1 250px;
+}
+
+
+
+#WhyChooseUs{
+    scroll-margin-top: 100px;
+}
+/* -------------------------------------------------- */
+/* Why Choose Us Section Ends */
+/* -------------------------------------------------- */ 
+
+/* -------------------------------------------------- */
+/* Hero Section Start */
+/* -------------------------------------------------- */
+.hero{
+    background-image: url("images/cover_image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+    display: flex;
+}
+
+.hero-box{
+    width: 100%;
+    min-height: 100vh;
+
+    /* background: rgba(170, 141, 141, 0.85);  */
+
+    background: rgba(71, 70, 70, 0.65);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0px 20px;
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-size: 30px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+h2{
+    margin-top: 0px;
+    font-size: 30px;
+    font-style: italic;
+    
+}
+.hero-text{
+    margin-top: 0px;
+    font-size: 18px;
+    font-weight:bold;
+    color:white;
+}
+
+.btn, .hero_call{
+    display:inline-block;
+    background: white;
+    color:black;
+    border:2px #0077cc solid;
+    padding:12px 24px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top:20px;
+
+    cursor:pointer;
+}
+.hero_call{
+    width: 132px;
+}
+.btn:hover{
+    transform:translateY(-2px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.8); 
+}
+.hero_call:hover{
+    transform:translateY(-2px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.8);   
+} 
+#home{
+    scroll-margin-top: 100px;
+}
+/* -------------------------------------------------- */
+/* Hero Section End */
+/* -------------------------------------------------- */
+
+
+/* -------------------------------------------------- */
+/* Info Section Start */
+/* -------------------------------------------------- */
+.Info_section{
+    padding:80px 0px;
+
+}
+.h1-text, .hero-rating{
+    color:white;
+}
+/* -------------------------------------------------- */
+/* Info Section End */
+/* -------------------------------------------------- */
+
+
+
+
+
+
+/* -------------------------------------------------- */
+/* Services Section Starts */
+/* -------------------------------------------------- */
+.service_section{
+    padding-top:100px;
+}
+
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* First 3 items take equal thirds */
+.service{
+    flex: 1 1 calc(33.333% - 20px);
+    max-width: calc(33.333% - 20px);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    text-align: center;
+    border: 1px solid orange;
+    box-sizing: border-box;
+}
+/* Last 2 items take equal halves */
+.service:nth-child(4),
+.service:nth-child(5) {
+    flex: 1 1 calc(50% - 15px);
+    max-width: calc(50% - 15px);
+}
+.service p{
+    text-align: left;
+}
+/* .service:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+} */
+.img{
+    width: 100%;
+    height: 180px;        /* control image height */
+    overflow: hidden;     /* hide overflow */
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.img-plumber{
+    width: 100%;
+    height: 130%;
+    object-fit: cover;   /* 🔥 keeps image nicely cropped */
+    border-radius: 6px;
+    transition: transform 0.5s ease;
+}
+.img-carpenter{
+    width: 100%;
+    height: 180%;
+    object-fit: cover;   /* 🔥 keeps image nicely cropped */
+    border-radius: 6px;
+    transition: transform 0.5s ease;
+}
+.img-gardener{
+    width: 100%;
+    height: 120%;
+    object-fit: cover;   /* 🔥 keeps image nicely cropped */
+    border-radius: 6px;
+    transition: transform 0.5s ease;
+}
+.img-cleaner,
+.img-handyman{
+    width: 100%;
+    height: 220%;
+    object-fit: cover;   /* 🔥 keeps image nicely cropped */
+    border-radius: 6px;
+    transition: transform 0.5s ease;
+}
+/* .img img:hover{
+    transform: scale(1.5);
+    cursor: pointer;
+} */
+.site-link{
+    padding:10px;
+    background-color: #0077ff;
+    color:white;
+    text-decoration: none;
+    border:none;
+    border-radius: 5px;
+}
+.site-link:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.8); 
+    cursor:pointer;
+    
+}
+/* -------------------------------------------------- */
+/* Services Section Ends */
+/* -------------------------------------------------- */
+
+/* -------------------------------------------------- */
+/* Contacts Section Starts */
+/* -------------------------------------------------- */
+
+.contact_section{
+    margin-top:100px;
+}
+
+.contacts_container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.contact-card{
+    text-align: center;
+    max-width: 220px;
+}
+
+.icon-circle{
+    width: 70px;
+    height: 70px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+}
+
+.icon-circle img{
+    width: 40px;
+    height: 40px;
+    /* filter: invert(1); */
+}
+.icon-circle img:hover{
+    transform: scale(1.1);
+}
+.contact-card h3{
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: blacl;
+}
+.contact-card p{
+    margin: 0;
+    font-size: 15px;
+}
+.contact-card a{
+    text-decoration: none;
+    color: black; 
+    display: inline-block;
+}
+
+.contact-card a:hover{
+    transform: scale(1.1);
+    cursor:hand;
+}
+#contact{
+    scroll-margin-top: 100px;
+}
+/* -------------------------------------------------- */
+/* Contacts Section Ends */
+/* -------------------------------------------------- */
+
+/* -------------------------------------------------- */
+/* How It Works Section Starts */
+/* -------------------------------------------------- */
+.how-it-works-section{
+    margin-top:100px;
+}
+
+.how-it-works-container{
+    display:flex;
+    flex-direction: column;
+    justify-content:left;
+    align-items:start;
+    gap:30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+.how-it-works-card{
+    flex: 1;
+}
+
+
+
+#HowItWorks{
+    scroll-margin-top: 100px;
+}
+/* -------------------------------------------------- */
+/* How It Works Section Ends */
+/* -------------------------------------------------- */
+
+
+/* -------------------------------------------------- */
+/* Quotation Section Starts */
+/* -------------------------------------------------- */
+.quote_section form{
+    max-width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    width:100%;
+}
+input, textarea, select{
+    padding:12px;
+    border:1px solid orange;
+    border-radius:6px;
+    width: 100%;
+    font-size: 16px;
+}
+#quotes{
+    scroll-margin-top: 100px;
+}
+/* -------------------------------------------------- */
+/* Quotation Section Ends */
+/* -------------------------------------------------- */
+
+/* Footer Section */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    color:white;
+    margin-top:40px;
+    
+}
+
+/* Modal Background */
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal Box */
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation: popup 0.3s ease;
+}
+
+/* Success Popup Box */
+
+.success-box{
+text-align:center;
+padding:30px;
+}
+
+/* Circle */
+
+.checkmark-circle{
+width:80px;
+height:80px;
+border-radius:50%;
+background:#28a745;
+margin:0 auto 20px;
+display:flex;
+align-items:center;
+justify-content:center;
+animation:pop 0.4s ease;
+}
+
+/* Checkmark */
+
+.checkmark{
+  width:25px;
+  height:50px;
+  border-right:5px solid white;
+  border-bottom:5px solid white;
+  transform:rotate(45deg);
+}
+
+/* Close Button */
+
+.close-btn {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Pop Animation */
+
+@keyframes popup {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+
+/* Mobile Friendly CSS Codes */
+@media(max-width:768px){
+
+#mainNav{
+    display:none;
+}
+#mainNav.show{
+    display:flex;
+    flex-direction:column;
+    position:absolute;
+    top:70px;
+    right:20px;
+    /* background:white; */
+    
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    z-index:999;
+    gap:0px;
+}
+
+#mainNav a{
+    margin:10px 0;
+    color:black;
+    font-style: italic;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.menu-toggle{
+    display:block;
+}
+
+.logo-text{
+    font-size:14px;
+}
+/* .logo-area{
+    transform:translateX(-30px);
+} */
+.trust-bar{
+    gap:15px;
+    font-size:14px;
+}
+
+.service,
+.service:nth-child(4),
+.service:nth-child(5) {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+}

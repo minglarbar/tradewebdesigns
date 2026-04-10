@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Trade Web Designs</title>
+        <link rel="stylesheet" href="styles.css">
+
+        <!-- 
+        BASIC SEO STTINGS
+        NEEED TO CUSTOMISE TITLE, DESCRIPTION, KEYWORDS, AUTHOR 
+        Why this matters
+        Title → appears in Google search results
+
+        Description → summary shown in search
+
+        Keywords → small SEO signal
+        -->
+        <meta name="description" content="Web Trade Designs provides simple and affordable business websites for tradies. Call now for simple and affordable website services.">
+        <meta name="keywords" content="websites, trade business, Brisbane">
+        <meta name="author" content="Web Trade Designs">
+
+            <!-- BASIC SEO STTINGS
+        Add Open Graph Tags (For Social Sharing)
+        When someone shares the site on Facebook or WhatsApp, these tags control the preview. 
+        NEED TO CUSTOMISE THE URL, CONTENT, DESCRIPTIONS, IMAGE CONTENT
+        -->
+        <meta property="og:title" content="Web Designs Service">
+        <meta property="og:description" content="Reliable website. Fast response and affordable rates.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://minglarbar.github.io/carpentry_business_demo">
+        <meta property="og:image" content="https://minglarbar.github.io/carpentry_business_demo/images/hero-2.png">
+        <!-- 
+        BASIC SEO STTINGS    
+        This helps Google understand the business. 
+        NEED TO CUSTOMISE DATA ACCORDINGLY
+        -->
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "Web designers",
+        "name": "Web Trade Designs",
+        "telephone": "0400512433",
+        "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7 Hillgrove Street",
+        "addressLocality": "Taigum",
+        "addressRegion": "QLD",
+        "postalCode": "4018",
+        "addressCountry": "AU"
+        },
+        "areaServed": "Brisbane",
+        "url": "https://minglarbar.github.io/carpentry_business_demo"
+        }
+        </script>
+    </head>
+
+    <body>
+
+        <!-- Header Section 
+         Include Logo, business name, navigation links to below sections. 
+         In mobile, hide navigation links and show humburger menu. 
+        -->
+        <div class="header">
+            <div class="header-left-section">
+                <img class="logo"src="images/logo-image-1.png">
+                <!-- <span class="logo-text">Trade <br> Web Designs</span> -->
+            </div>
+            <div class="header-middle-section">
+                <div id="mainNav" class="nav">
+                    <a class="nav-link" href="#home">Home</a>                    
+                    <a class="nav-link" href="#WhyChooseUs">Why Choose Us</a>
+                    <a class="nav-link" href="#services">Demo Websites</a>
+                    <a class="nav-link" href="#contact">Contacts</a>
+                    <a class="nav-link" href="#HowItWorks">How It Works</a>
+                    <a class="nav-link" href="#quotes">Quote</a>
+                </div>
+            </div>
+            <div class="header-right-section">
+                <a class="phone-box" href="tel:0400512433">
+                    <img class="phone-icon" src="images/phone-call.png">
+                    <span class="phone-number">0400 512 433</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+        </div>
+   
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+                <div class="hero-box">
+                    <h1>Simple, Affordable Websites</h1>
+                    <h2>for Tradies</h2>
+                    <p class="hero-text">Get more calls and enquiries with a professional website designed for your business.</p>
+                    <a href="#quotes" class="btn">Free Quote</a>
+                    <a  class="hero_call" href="tel:0000111222">Call Now</a>
+                        
+                    
+                </div>
+        </section>
+         <!--Why Choose Us Section-->
+        <section class="why-choose-us-section" >
+            <div class="container">
+                <h2 class="sections-title" id="WhyChooseUs">Why Choose Us</h2>
+                <div class="why-choose-us-container">
+                    <div class="why-choose-us-card">
+                        ✔ 20+ years software experience
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ Simple and affordable pricing
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ One time payment only
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ No hidden fees
+                    </div>
+                     <div class="why-choose-us-card">
+                        ✔ One year free support
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ 100% money back guarantee within 1 year
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ Focused on real business results
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ Fast and mobile-friendly
+                    </div>                    
+                    <div class="why-choose-us-card">
+                        ✔ High quality professional sites
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ Easy communication features
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ Search engine optimized
+                    </div>
+                    <div class="why-choose-us-card">
+                        ✔ Fast, secure, and reliable website
+                    </div>                    
+                    
+                    
+                   
+                </div>
+            </div>
+
+         </section>
+
+
+
+        <!-- Service Section -->
+        <section class="service_section" id="services">
+            <div class="container">
+                <h2 class="sections-title">Demo Websites</h2>
+                
+                <div class="grid">
+
+                    <div class="service">
+                        <div class="img"><img class="img-plumber" src="images/plumber-site-1.jpg" alt="Plumbing Demo Site"></div>
+                        <h3>Plumbers Demo Website</h3>
+                        <br><br>
+                        <a class="site-link" href="https://minglarbar.github.io/plumbing_business_demo">Visit Site</a>
+                    </div>
+
+                    <div class="service">
+                        <div class="img"><img class="img-carpenter" src="images/carpenter-site.jpg" alt="Carpenter Demo Site"></div>
+                        <h3>Carpenters Demo Website</h3>
+                        <br><br>
+                        <a class="site-link" href="https://minglarbar.github.io/carpentry_business_demo">Visit Site</a>
+                    </div>
+
+                    <div class="service">
+                        <div class="img"><img class="img-gardener" src="images/gardener-site.jpg" alt="Gardener Demo Site"></div>
+                        <h3>Gardeners Demo Website</h3>
+                        <br><br>
+                        <a class="site-link" href="https://minglarbar.github.io/gardening_business_demo">Visit Site</a>
+                    </div>
+
+                    <div class="service">
+                        <div class="img"><img class="img-cleaner" src="images/cleaner-site.jpg" alt="Cleaner Demo Site"></div>
+                        <h3>Cleaners Demo Website</h3>
+                        <br><br>
+                        <a class="site-link" href="https://minglarbar.github.io/cleaning_business_demo">Visit Site</a>
+                    </div>
+
+                    <div class="service">
+                        <div class="img"><img class="img-handyman" src="images/handyman-site.jpg" alt="Handyman Demo Site"></div>
+                        <h3>Handyman Demo Website</h3>
+                         <br><br>
+                        <a class="site-link" href="https://minglarbar.github.io/handyman_business_demo">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+        </section> 
+
+        <!-- Contact Us Section -->
+         <section class="contact_section" >
+            <div class="container">
+                <h2 class="sections-title" id="contact">Contact Us</h2>
+                <div class="contacts_container">
+                    <div class="contact-card">
+                        <div class="icon-circle">
+                            <a href="tel:0400512433"><img src="images/phone-call.png" alt="Phone"></a>
+                        </div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:0400512433">0400 512 433</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="icon-circle">
+                            <a href="#quotes"><img src="images/email.png" alt="Email"></a>
+                        </div>
+                        <h3>Email</h3>
+                        <p><a href="#quotes">minglarbar@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="icon-circle">
+                            <a href="sms:0400512433" class="sms-btn"><img src="images/sms.png" alt="SMS"></a>
+                        </div>
+                            <h3>SMS</h3>
+                            <p><a class="sms-btn">0400 512 433</a></p>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+        <!-- How It Works Section -->
+         <section class="how-it-works-section" >
+            <div class="container">
+                <h2 class="sections-title" id="HowItWorks">How It Works</h2>
+                <div class="how-it-works-container">
+                    <div class="how-it-works-card">
+                        <h3>Step 1 - Discussion </h3>
+                        We discuss your business and what services you offer.
+                        I understand what you need and your goals.
+                    </div>
+                    <div class="how-it-works-card">
+                        <h3>Step 2 - Build</h3>
+                        I create a simple, professional website tailored to your business.
+                    </div>
+                    <div class="how-it-works-card">
+                        <h3>Step 3 - Review & Adjust</h3>
+                        You review the website and request any changes.
+                        I make updates until you are satisfied.
+                    </div>
+                    <div class="how-it-works-card">
+                        <h3>Step 4 - Domain Setup</h3>
+                        I help you register your own domain name with your preferred provider.
+                    </div>
+                    <div class="how-it-works-card">
+                        <h3>Step 5 - Go Live</h3>
+                        Your website is published and ready for customers.
+                    </div>
+                    <div class="how-it-works-card">
+                        <h3>Step 6 - Payment</h3>
+                        Once you are happy with the website, you make a one-time payment of A$499.
+                        I then provide you with the full website files.
+                    </div>
+                    <div class="how-it-works-card">
+                        <h3>Step 7 - Ongoing Support</h3>
+                        You can request minor updates (eg. update phone number) free of charge for 12 months.
+                        After that, updates are available at a fixed rate of A$30 per request.
+                    </div>
+                    <p>No ongoing fees — you fully own your website.</p>
+                    <P>Ongoing costs such as your domain name (and optional services like email) are paid directly to your chosen providers. I do not charge any ongoing fees.</P>
+                </div>
+                
+            </div>
+         </section>
+
+        <!-- Quotation Section -->
+        <section class="quote_section" >
+            <div class="container">
+                <h2 class="sections-title" id="quotes">Request a Free Quote</h2>
+                <form id="quoteForm">
+                    <input type="text" placeholder="Your Name" name="name" id="name" required>
+                    <input type="email" placeholder="Email Address" name="email" id="email" required>
+                    <input type="tel" placeholder="Phone Number" name="phone" id="phone">
+
+                    <label>Service Required</label>
+                    <select name="service" id="service">
+                        <option>Build a new site</option>
+                        <option>Update request for existing site</option>
+                    </select>
+                    <label>Suburb</label>
+                    <input type="text" name="suburb" id="suburb">
+                    <textarea placeholder="Your business type details" name="message" id="message" rows="4"></textarea>
+                    <!-- <button class="btn">Send Request</button> -->
+                    <button class="btn" type="submit">Get A Free Quote</button>
+                </form>
+                <p id="formMessage"></p>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer>
+            <p>© 2026 Trade Web Designs</p>
+            <p>All rights reserved.</p>
+        </footer>
+         
+            <!-- Modal window for result -->
+    <div id="successModal" class="modal">
+
+        <div class="modal-content success-box">
+
+            <div class="checkmark-circle">
+            <div class="checkmark"></div>
+        </div>
+
+        <h3 id="thank-you"></h3>
+    </div>
+
+    </div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+    // Conants value of EmailJs API
+    const public_key = "QMeN3Vqx6sZoMFy0w"
+    const service_key ="service_au3jk24";
+    const template_key = "template_mvlc6lx";
+    emailjs.init({
+    publicKey: public_key
+    });
+
+    document.getElementById("quoteForm").addEventListener("submit", function(e){
+        e.preventDefault();
+
+        const params = {
+            name: document.getElementById("name").value,
+            phone: document.getElementById("phone").value,
+            email: document.getElementById("email").value,
+            service: document.getElementById("service").value,
+            suburb: document.getElementById("suburb").value,
+            message: document.getElementById("message").value
+        };
+
+        var name = document.getElementById("name").value;
+        
+        emailjs.send(service_key, template_key,params)
+        .then(function(){
+
+            document.getElementById("quoteForm").reset();
+
+            const modal = document.getElementById("successModal");
+        
+            
+            document.getElementById("thank-you").innerHTML = `Thanks ${name}! Your service request has been sent. We'll contact you soon.`;
+            modal.style.display = "flex";
+
+            setTimeout(function(){
+                modal.style.display = "none";
+            },4000);
+
+        })
+        .catch(function(error){
+            alert("Failed to send message.");
+            console.log(error);
+        });
+    });
+
+    const modal = document.getElementById("successModal");
+    //const closeBtn = document.querySelector(".close-btn");
+
+    //closeBtn.onclick = function() {
+    //modal.style.display = "none";
+    //}
+
+    window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+    }
+    //This script is for hamburger menu for mobiles 
+
+    const menuBtn = document.getElementById("menuToggle");
+    const nav = document.getElementById("mainNav");
+    const navLinks = document.querySelectorAll("#mainNav a");
+    menuBtn.addEventListener("click", function(){
+
+        nav.classList.toggle("show");
+
+        if(nav.classList.contains("show")){
+        menuBtn.innerHTML = "✕";
+        }else{
+        menuBtn.innerHTML = "☰";
+        }
+
+    });
+
+    navLinks.forEach(function(link){
+        link.addEventListener("click", function(){
+
+            nav.classList.remove("show");
+            menuBtn.innerHTML = "☰";
+
+        });
+    });
+
+
+
+
+
+
+
+</script>
+    </body>
+</html>
